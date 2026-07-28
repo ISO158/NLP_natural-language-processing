@@ -4,7 +4,7 @@
 
   ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
   ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-  ![Data Science](https://img.shields.io/badge/Data_Science-PLN-blue?style=for-the-badge)
+  ![Data Science](https://img.shields.io/badge/Data_Science-NLP-blue?style=for-the-badge)
   ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
   ![USP](https://img.shields.io/badge/IME_USP-Black?style=for-the-badge)
 </div>
@@ -12,7 +12,7 @@
 <br>
 
 ## 📖 Sobre o Repositório
-Este repositório documenta a evolução dos estudos em **Processamento de Linguagem Natural (PLN)**, com foco exclusivo na língua portuguesa. O material compila os *Jupyter Notebooks*, anotações teóricas e implementações práticas desenvolvidas durante o curso "Processamento Neural de Linguagem Natural em Português I", ministrado pelo Instituto de Matemática e Estatística (IME) da Universidade de São Paulo (USP) através do Coursera. 
+Este repositório documenta a evolução dos estudos em **Natural Language Processing (NLP)**, com foco exclusivo na língua portuguesa. O material compila os *Jupyter Notebooks*, anotações teóricas e implementações práticas desenvolvidas durante o curso "Processamento Neural de Linguagem Natural em Português I", ministrado pelo Instituto de Matemática e Estatística (IME) da Universidade de São Paulo (USP) através do Coursera. 
 
 O objetivo é solidificar as bases de Deep Learning aplicadas a textos, estruturando um portfólio analítico e avançando na aplicação de modelos preditivos.
 
